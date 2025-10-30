@@ -1,1 +1,1 @@
-Lab002_Python
+print ("Hello world")
